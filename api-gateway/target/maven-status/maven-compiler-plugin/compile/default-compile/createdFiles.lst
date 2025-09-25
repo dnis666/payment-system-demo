@@ -1,0 +1,5 @@
+com/example/payment/service/PaymentProducer.class
+com/example/payment/config/RabbitConfig.class
+com/example/payment/model/PaymentRequest.class
+com/example/payment/PaymentApplication.class
+com/example/payment/controller/PaymentController.class

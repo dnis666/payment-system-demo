@@ -1,0 +1,4 @@
+com/example/worker/repository/PaymentRepository.class
+com/example/worker/config/RabbitConfig.class
+com/example/worker/WorkerApplication.class
+com/example/worker/model/Payment.class

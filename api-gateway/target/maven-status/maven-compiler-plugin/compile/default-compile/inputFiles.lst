@@ -1,0 +1,5 @@
+/Users/denispalharesgoncalves/Downloads/payment-system-demo-v2/api-gateway/src/main/java/com/example/payment/service/PaymentProducer.java
+/Users/denispalharesgoncalves/Downloads/payment-system-demo-v2/api-gateway/src/main/java/com/example/payment/controller/PaymentController.java
+/Users/denispalharesgoncalves/Downloads/payment-system-demo-v2/api-gateway/src/main/java/com/example/payment/config/RabbitConfig.java
+/Users/denispalharesgoncalves/Downloads/payment-system-demo-v2/api-gateway/src/main/java/com/example/payment/model/PaymentRequest.java
+/Users/denispalharesgoncalves/Downloads/payment-system-demo-v2/api-gateway/src/main/java/com/example/payment/PaymentApplication.java

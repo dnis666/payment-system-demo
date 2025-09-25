@@ -1,0 +1,9 @@
+package com.example.worker.repository;
+
+import com.example.worker.model.Payment;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface PaymentRepository extends JpaRepository<Payment, Long> {
+}
